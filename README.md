@@ -20,19 +20,28 @@ Now you are good to go! To run => enter ```bash./sudoku``` from anywhere in the 
 ### Gameplay Previews
 
 
-1. Difficulty Selection
+1. **Difficulty Selection**<br>
+<img src="menu.png" alt="Difficulty Selection" width="600">
 
-2. Active Gameplay
+2. **Active Gameplay**<br>
+<img src="gameplay.png" alt="Active Gameplay" width="600">
 
-3. Correct Placement (+1 Point)
+3. **Correct Placement (+1 Point)**<br>
+<img src="correct_placement.png" alt="Correct Placement" width="600">
 
-4. Incorrect Placement (-0.5 Points)
+4. **Incorrect Placement (-0.5 Points)**<br>
+<img src="incorrect_placement.png" alt="Incorrect Placement" width="600">
 
-5. Invalid Input Handling
+5. **Invalid Input Handling**<br>
+<img src="Invalid_inp.png" alt="Invalid Input" width="600">
 
-6. Victory Screen
+6. **Victory Screen**<br>
+<img src="win.png" alt="Victory Screen" width="600">
 
 ### Working of Puzzle Generation:
+
+
+
 
 **Step 1: Diagonal Seeding** 
 
